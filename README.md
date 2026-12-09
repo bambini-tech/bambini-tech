@@ -23,13 +23,13 @@
 I build products for people who trade on chain, from the bottom of the stack to the top: data pipelines, analysis engines, holder maps that show who really owns a token, bots and APIs, mobile apps and the interfaces people use every day. I ship in small steps, every day, across several projects at once. This page keeps count on its own.
 
 <!-- live:now -->
-**This week:** 40 commits across 1 project, all of them in **DigitalDon**. **Today:** 11 so far. **Streak:** 18 days in a row.
+**This week:** 97 commits across 3 projects, most of them in **DigitalDon**. **Today:** 19 so far. **Streak:** 18 days in a row.
 <!-- /live:now -->
 
 <!-- live:stats -->
 <div align="center">
 
-| **1,880** | **436** | **29/30** | **18** | **23** | **1** |
+| **2,099** | **526** | **29/30** | **18** | **23** | **3** |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | commits, last 12 months | commits, last 30 days | days active | day streak | longest streak | projects this month |
 
@@ -71,6 +71,13 @@ I build products for people who trade on chain, from the bottom of the stack to 
 | Project | This week | Last 30 days | Every day, last 30 | Last commit |
 |:--|--:|--:|:--|:--|
 | **DigitalDon** | 40 | 436 | `▆▂▆▆▄▇█▇▅▃▃ ▆▅▃▁▃▄▄▁▂▃▂▄█▂▂▄▄▃` | today |
+| **DiDo Mobile** | 49 | 67 | `                         ▃▃█▃▃` | today |
+| **Zuum** | 8 | 23 | `                      ▂ █▅▃▆▃ ` | yesterday |
+| **DiDo-for-Blockscout** | 0 | 0 | `                              ` | 36 days ago |
+| **0xROAM** | 0 | 0 | `                              ` | 89 days ago |
+| **v4.fun-auto-deployer** | 0 | 0 | `                              ` | 96 days ago |
+| **MultiShadow** | 0 | 0 | `                              ` | 140 days ago |
+| **AuraTracks** | 0 | 0 | `                              ` | 142 days ago |
 <!-- /live:projects -->
 
 <picture>
