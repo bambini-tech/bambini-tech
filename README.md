@@ -2,9 +2,9 @@
 
 <a href="https://dido.surf">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-  <img src="assets/header-dark.svg" width="100%" alt="bambini-tech: I build on-chain products for people who trade." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=5d2e85a4" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=c9f6df40" />
+  <img src="assets/header-dark.svg?v=5d2e85a4" width="100%" alt="bambini-tech: I build on-chain products for people who trade." />
 </picture>
 </a>
 
@@ -76,9 +76,9 @@ I build products for people who trade on chain, from the bottom of the stack to 
 <!-- /live:projects -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg" />
-  <img src="assets/activity-dark.svg" width="100%" alt="Every commit across every project, last 12 months." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=df92ced7" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=ff894c67" />
+  <img src="assets/activity-dark.svg?v=df92ced7" width="100%" alt="Every commit across every project, last 12 months." />
 </picture>
 
 <sub>Every commit across all my repositories, updated every hour.</sub>
@@ -95,9 +95,9 @@ I build products for people who trade on chain, from the bottom of the stack to 
 
 <a href="https://dido.surf">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dido-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/dido-light.svg" />
-  <img src="assets/dido-dark.svg" width="100%" alt="DiDo, the trading terminal: discover, analyze, trade. Live at dido.surf." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dido-dark.svg?v=a11339ec" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/dido-light.svg?v=d832eef0" />
+  <img src="assets/dido-dark.svg?v=a11339ec" width="100%" alt="DiDo, the trading terminal: discover, analyze, trade. Live at dido.surf." />
 </picture>
 </a>
 
@@ -113,9 +113,9 @@ I build products for people who trade on chain, from the bottom of the stack to 
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/family-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/family-light.svg" />
-  <img src="assets/family-dark.svg" width="100%" alt="Also in DigitalDon: Web Analyzer, Telegram bot, API and MCP, Widget." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/family-dark.svg?v=f9c08cfb" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/family-light.svg?v=74c13b73" />
+  <img src="assets/family-dark.svg?v=f9c08cfb" width="100%" alt="Also in DigitalDon: Web Analyzer, Telegram bot, API and MCP, Widget." />
 </picture>
 
 <p>
@@ -178,7 +178,7 @@ I build products for people who trade on chain, from the bottom of the stack to 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
-  <img src="assets/footer-dark.svg" width="100%" alt="stop guessing. start scoring." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=b24c4fed" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=9609308f" />
+  <img src="assets/footer-dark.svg?v=b24c4fed" width="100%" alt="stop guessing. start scoring." />
 </picture>
