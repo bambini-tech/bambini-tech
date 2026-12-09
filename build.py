@@ -618,8 +618,8 @@ def live_blocks(data, act):
         blocks["stats"] = ("<div align=\"center\">\n\n| " + " | ".join(f"**{n}**" for n, _ in stats) + " |\n|"
                            + ":---:|" * len(stats) + "\n| " + " | ".join(l for _, l in stats) + " |\n\n</div>")
         rows = ["| Project | This week | Last 30 days | Every day, last 30 | Last commit |", "|:--|--:|--:|:--|:--|"]
-        for p in act["projects"][:8]:
-            if not p["year"]:
+        for p in act["projects"]:  # only projects with a commit in the last 30 days
+            if not p["d30"]:
                 continue
             rows.append(f"| **{p['label']}** | {p['week']} | {p['d30']} | `{A.sparkline(p['spark'])}` | {A.ago(p['last'], act['today'])} |")
         blocks["projects"] = "\n".join(rows)

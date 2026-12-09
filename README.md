@@ -73,11 +73,6 @@ I build products for people who trade on chain, from the bottom of the stack to 
 | **DigitalDon** | 40 | 436 | `▆▂▆▆▄▇█▇▅▃▃ ▆▅▃▁▃▄▄▁▂▃▂▄█▂▂▄▄▃` | today |
 | **DiDo Mobile** | 49 | 67 | `                         ▃▃█▃▃` | today |
 | **Zuum** | 8 | 23 | `                      ▂ █▅▃▆▃ ` | yesterday |
-| **DiDo-for-Blockscout** | 0 | 0 | `                              ` | 36 days ago |
-| **0xROAM** | 0 | 0 | `                              ` | 89 days ago |
-| **v4.fun-auto-deployer** | 0 | 0 | `                              ` | 96 days ago |
-| **MultiShadow** | 0 | 0 | `                              ` | 140 days ago |
-| **AuraTracks** | 0 | 0 | `                              ` | 142 days ago |
 <!-- /live:projects -->
 
 <picture>
