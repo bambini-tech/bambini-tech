@@ -1,0 +1,36 @@
+name: profile
+
+# Every hour: count the commits in every repository the account works in,
+# read DigitalDon's public changelogs, then redraw the graphics and rewrite the
+# live numbers in README.md. A commit only when something changed.
+# Public repo, so these minutes are free.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: count the work and redraw
+        env:
+          # A read-only fine-grained token (all repositories: Contents, Metadata).
+          # Without it only public repositories are counted.
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+        run: python3 build.py
+      - name: commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets README.md
+          git diff --cached --quiet || (git commit -m "profile: live numbers" && git push)

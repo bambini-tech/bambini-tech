@@ -1,0 +1,12 @@
+{
+  "owner": "bambini-tech",
+  "timezone": "Europe/Berlin",
+  "labels": {
+    "digitaldon": "DigitalDon",
+    "digitaldon-public": "DigitalDon docs",
+    "dido-mobile": "DiDo Mobile",
+    "zuum": "Zuum"
+  },
+  "hide": [],
+  "extra_repos": []
+}
