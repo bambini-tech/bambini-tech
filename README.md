@@ -81,7 +81,7 @@ I build products for people who trade on chain, from the bottom of the stack to 
   <img src="assets/activity-dark.svg?v=df92ced7" width="100%" alt="Every commit across every project, last 12 months." />
 </picture>
 
-<sub>Every commit across all my repositories, updated every hour.</sub>
+<sub>Every commit across all my repositories, updated every day.</sub>
 
 <br/>
 
