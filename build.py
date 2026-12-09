@@ -618,8 +618,8 @@ def live_blocks(data, act):
         blocks["stats"] = ("<div align=\"center\">\n\n| " + " | ".join(f"**{n}**" for n, _ in stats) + " |\n|"
                            + ":---:|" * len(stats) + "\n| " + " | ".join(l for _, l in stats) + " |\n\n</div>")
         rows = ["| Project | This week | Last 30 days | Every day, last 30 | Last commit |", "|:--|--:|--:|:--|:--|"]
-        for p in act["projects"][:8]:
-            if not p["year"]:
+        for p in act["projects"]:  # only projects with a commit in the last 30 days
+            if not p["d30"]:
                 continue
             rows.append(f"| **{p['label']}** | {p['week']} | {p['d30']} | `{A.sparkline(p['spark'])}` | {A.ago(p['last'], act['today'])} |")
         blocks["projects"] = "\n".join(rows)
@@ -651,8 +651,24 @@ def write_readme(data, act):
     for name, block in live_blocks(data, act).items():
         text = re.sub(rf"(<!-- live:{name} -->).*?(<!-- /live:{name} -->)",
                       lambda m: m.group(1) + "\n" + block + "\n" + m.group(2), text, flags=re.S)
+    text = bust_cache(text)
     with open(path, "w") as f:
         f.write(text)
+
+
+def bust_cache(text):
+    """Every graphic's link carries a short hash of its content, so browsers
+    and GitHub's image cache fetch a new copy the moment it changes, and an
+    unchanged image keeps its link (no commit when nothing moved)."""
+    import hashlib
+
+    def tag(m):
+        path = os.path.join(HERE, "assets", m.group(1))
+        if not os.path.exists(path):
+            return m.group(0)
+        h = hashlib.sha1(open(path, "rb").read()).hexdigest()[:8]
+        return f"assets/{m.group(1)}?v={h}"
+    return re.sub(r"assets/([a-z0-9-]+\.svg)(?:\?v=[0-9a-f]+)?", tag, text)
 
 
 def main():
