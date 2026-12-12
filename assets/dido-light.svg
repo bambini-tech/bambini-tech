@@ -35,11 +35,11 @@
 <rect class="bg" width="1200" height="400"/>
 <rect width="1200" height="400" fill="url(#dots)"/>
 <radialGradient id="dglow" cx="880" cy="200" r="340" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0c0d10" stop-opacity=".07"/><stop offset="1" stop-color="#0c0d10" stop-opacity="0"/></radialGradient><rect width="1200" height="400" fill="url(#dglow)"/>
-<g class="mono" font-size="11" letter-spacing="2"><circle class="ink pulse" cx="78" cy="70" r="3.5"/><text class="ink o55" x="92" y="74">NOW SHIPPING · v0.103.4</text></g>
+<g class="mono" font-size="11" letter-spacing="2"><circle class="ink pulse" cx="78" cy="70" r="3.5"/><text class="ink o55" x="92" y="74">NOW SHIPPING · v0.107.0</text></g>
 <text class="ink sans" x="68" y="150" font-size="78" font-weight="700" letter-spacing="-3">DiDo</text>
 <text class="ink sans" x="72" y="194" font-size="26" font-weight="650" letter-spacing="-.5">Discover. Analyze. Trade.</text>
 <text class="ink o55 sans" font-size="16"><tspan x="72" y="232">The trading terminal I am building. The holder map is</tspan><tspan x="72" y="255">the ground, and the chart, the security strip and your</tspan><tspan x="72" y="278">trades sit right on top of it. One surface.</tspan></text>
-<rect class="ink" x="72" y="310" width="208" height="46" rx="23"/><text class="bg sans" x="100" y="339" font-size="17" font-weight="700">dido.surf  →</text><text class="ink o30 mono" font-size="11.5" letter-spacing="1"><tspan x="300" y="329">170 RELEASES IN 12 WEEKS</tspan><tspan x="300" y="347">BETA OPEN TO $DON HOLDERS</tspan></text>
+<rect class="ink" x="72" y="310" width="208" height="46" rx="23"/><text class="bg sans" x="100" y="339" font-size="17" font-weight="700">dido.surf  →</text><text class="ink o30 mono" font-size="11.5" letter-spacing="1"><tspan x="300" y="329">174 RELEASES IN 12 WEEKS</tspan><tspan x="300" y="347">BETA OPEN TO $DON HOLDERS</tspan></text>
 <clipPath id="win"><rect x="600" y="34" width="568" height="332" rx="14"/></clipPath>
 <g clip-path="url(#win)"><rect class="bg" x="600" y="34" width="568" height="332"/><rect class="ink" x="600" y="34" width="568" height="332" fill-opacity=".03"/>
 <g opacity=".45"><g style="transform-origin:884.0px 219px"><circle class="line spin1" cx="884.0" cy="219" r="52.2" stroke-opacity=".22" stroke-dasharray="2 9"/><circle class="line spin2" cx="884.0" cy="219" r="86.4" stroke-opacity=".10" stroke-dasharray="50 16"/><circle class="line spin1" cx="884.0" cy="219" r="135.0" stroke-opacity=".06" stroke-dasharray="1 7"/></g>

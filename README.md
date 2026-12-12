@@ -2,9 +2,9 @@
 
 <a href="https://dido.surf">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=54570924" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=a2745f19" />
-  <img src="assets/header-dark.svg?v=54570924" width="100%" alt="bambini-tech: I build on-chain products for people who trade." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=0c1fc97a" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=0e46342b" />
+  <img src="assets/header-dark.svg?v=0c1fc97a" width="100%" alt="bambini-tech: I build on-chain products for people who trade." />
 </picture>
 </a>
 
@@ -23,13 +23,13 @@
 I build products for people who trade on chain, from the bottom of the stack to the top: data pipelines, analysis engines, holder maps that show who really owns a token, bots and APIs, mobile apps and the interfaces people use every day. I ship in small steps, every day, across several projects at once. This page keeps count on its own.
 
 <!-- live:now -->
-**This week:** 120 commits across 3 projects, most of them in **DigitalDon**. **Today:** 0 so far. **Streak:** 19 days in a row.
+**This week:** 147 commits across 4 projects, most of them in **DigitalDon**. **Today:** 0 so far. **Streak:** 20 days in a row.
 <!-- /live:now -->
 
 <!-- live:stats -->
 <div align="center">
 
-| **2,122** | **521** | **28/30** | **19** | **23** | **3** |
+| **2,149** | **521** | **28/30** | **20** | **23** | **4** |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | commits, last 12 months | commits, last 30 days | days active | day streak | longest streak | projects this month |
 
@@ -70,15 +70,16 @@ I build products for people who trade on chain, from the bottom of the stack to 
 <!-- live:projects -->
 | Project | This week | Last 30 days | Every day, last 30 | Last commit |
 |:--|--:|--:|:--|:--|
-| **DigitalDon** | 50 | 418 | `▆▆▄▇█▇▅▃▃ ▆▅▃▁▃▄▄▁▂▃▂▄█▂▂▄▄▃▃ ` | yesterday |
-| **DiDo Mobile** | 59 | 77 | `                       ▃▃█▃▄▂ ` | yesterday |
-| **Zuum** | 11 | 26 | `                    ▂ █▅▃▆▃ ▄ ` | yesterday |
+| **DigitalDon** | 66 | 407 | `▆▄▇█▇▅▃▃ ▆▅▃▁▃▄▄▁▂▃▂▄█▂▂▄▄▃▃▄ ` | yesterday |
+| **DiDo Mobile** | 64 | 82 | `                      ▃▃█▃▄▃▂ ` | yesterday |
+| **Zuum** | 11 | 26 | `                   ▂ █▅▃▆▃ ▄  ` | 2 days ago |
+| **DigitalDon docs** | 6 | 6 | `                            █ ` | yesterday |
 <!-- /live:projects -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=1540c192" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=a632963a" />
-  <img src="assets/activity-dark.svg?v=1540c192" width="100%" alt="Every commit across every project, last 12 months." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=3077ca9c" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=4a1696f1" />
+  <img src="assets/activity-dark.svg?v=3077ca9c" width="100%" alt="Every commit across every project, last 12 months." />
 </picture>
 
 <sub>Every commit across all my repositories, updated every day.</sub>
@@ -90,19 +91,19 @@ I build products for people who trade on chain, from the bottom of the stack to 
 **[DigitalDon](https://digitaldon.net)** is my main project: on-chain intel that tells you what a token really is before you put money in it.
 
 <!-- live:releases -->
-**691 releases** since May 2026, **199** of them in the last 30 days.
+**698 releases** since May 2026, **196** of them in the last 30 days.
 <!-- /live:releases -->
 
 <a href="https://dido.surf">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dido-dark.svg?v=1252ffc4" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/dido-light.svg?v=56f67182" />
-  <img src="assets/dido-dark.svg?v=1252ffc4" width="100%" alt="DiDo, the trading terminal: discover, analyze, trade. Live at dido.surf." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dido-dark.svg?v=7d6a1391" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/dido-light.svg?v=035627b1" />
+  <img src="assets/dido-dark.svg?v=7d6a1391" width="100%" alt="DiDo, the trading terminal: discover, analyze, trade. Live at dido.surf." />
 </picture>
 </a>
 
 <!-- live:dido -->
-`v0.103.4` · **170 releases in 12 weeks** · last shipped **Dec 10, 2026**
+`v0.107.0` · **174 releases in 12 weeks** · last shipped **Dec 11, 2026**
 <!-- /live:dido -->
 
 **[DiDo](https://dido.surf)** is the trading terminal I'm building on top of it. Most trading screens put the chart first and hide the holders a few clicks away. DiDo turns that around: the holder map is the ground of the whole page, so you see who holds a token, which wallets move together and where the supply sits *while* you trade it. The chart, the security strip, your wallet and your trades sit on top. Discover, analyze and trade from one surface. The beta is open to `$DON` holders.
@@ -130,12 +131,12 @@ I build products for people who trade on chain, from the bottom of the stack to 
 **Recently shipped in DigitalDon**
 
 <!-- live:log -->
-- **Telegram bot** `v2.169.1` · dec 10: NFT pictures in wallet scans load more reliably under load, and a broken or hostile image can no longer slow…
-- **Website** `v2.3.9` · dec 10: digitaldon.net can no longer be shown inside another site's frame, and browsers keep to HTTPS for it.
-- **Widget** `v1.11.5` · dec 10: Embed statistics are harder to skew: made-up sites cannot crowd out real ones, and a site that embedded the w…
-- **DiDo** `v0.103.4` · dec 10: A wallet's realised profit or loss now shows in green or red, like the rest of its PnL.
-- **DiDo backend** `v0.43.1` · dec 10: Trade monitoring is more precise: trades that were never really sent no longer count as failures of a trading…
-- **Web Analyzer** `v2.13.1` · dec 9: Pinch-zooming the holder map on a phone or trackpad is smooth and precise: the map follows your fingers inste…
+- **DiDo** `v0.107.0` · dec 11: On laptop screens the DiDo home now shows the same three columns as a big screen: your watchlist, what change…
+- **DiDo** `v0.106.0` · dec 11: DiDo now counts which features are used and which tokens are opened, under the same anonymous browser id as i…
+- **DiDo** `v0.105.0` · dec 11: DiDo now counts its visitors, anonymously: a random id kept in your browser (no cookie), with only a coarse d…
+- **DiDo** `v0.104.0` · dec 11: On a phone, a scanned token now opens on its holder map, with the chart as a sheet at the bottom: tap or pull…
+- **DiDo backend** `v0.45.1` · dec 11: Signing in to DiDo can no longer be blocked by someone requesting sign-in codes for your wallet's address.
+- **DiDo backend** `v0.45.0` · dec 11: DiDo's own statistics now cover which features are used and which tokens are opened, tied only to the same an…
 <!-- /live:log -->
 
 <details>
@@ -145,12 +146,12 @@ I build products for people who trade on chain, from the bottom of the stack to 
 <!-- live:products -->
 | Product | Version | Releases | Last shipped |
 |:--|:--|--:|:--|
-| [DiDo](https://dido.surf) | [`v0.103.4`](https://github.com/bambini-tech/digitaldon-public/blob/main/changelog/dido.md) | 170 | Dec 10, 2026 |
+| [DiDo](https://dido.surf) | [`v0.107.0`](https://github.com/bambini-tech/digitaldon-public/blob/main/changelog/dido.md) | 174 | Dec 11, 2026 |
 | [Telegram bot](https://t.me/DigitalDonAnalyzeBot) | [`v2.169.1`](https://github.com/bambini-tech/digitaldon-public/blob/main/changelog/bot.md) | 265 | Dec 10, 2026 |
 | [Web Analyzer](https://analyzer.digitaldon.net) | [`v2.13.1`](https://github.com/bambini-tech/digitaldon-public/blob/main/changelog/webapp.md) | 96 | Dec 9, 2026 |
 | [Widget](https://widget.digitaldon.net/demo) | [`v1.11.5`](https://github.com/bambini-tech/digitaldon-public/blob/main/changelog/widget.md) | 38 | Dec 10, 2026 |
 | [Website](https://digitaldon.net) | [`v2.3.9`](https://github.com/bambini-tech/digitaldon-public/blob/main/changelog/website.md) | 58 | Dec 10, 2026 |
-| [DiDo backend](https://dido.surf) | [`v0.43.1`](https://github.com/bambini-tech/digitaldon-public/blob/main/changelog/dido-backend.md) | 64 | Dec 10, 2026 |
+| [DiDo backend](https://dido.surf) | [`v0.45.1`](https://github.com/bambini-tech/digitaldon-public/blob/main/changelog/dido-backend.md) | 67 | Dec 11, 2026 |
 <!-- /live:products -->
 
 </details>
