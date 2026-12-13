@@ -2,9 +2,9 @@
 
 <a href="https://dido.surf">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=0c1fc97a" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=0e46342b" />
-  <img src="assets/header-dark.svg?v=0c1fc97a" width="100%" alt="bambini-tech: I build on-chain products for people who trade." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=9c6199a1" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=d63ddb02" />
+  <img src="assets/header-dark.svg?v=9c6199a1" width="100%" alt="bambini-tech: I build on-chain products for people who trade." />
 </picture>
 </a>
 
@@ -23,13 +23,13 @@
 I build products for people who trade on chain, from the bottom of the stack to the top: data pipelines, analysis engines, holder maps that show who really owns a token, bots and APIs, mobile apps and the interfaces people use every day. I ship in small steps, every day, across several projects at once. This page keeps count on its own.
 
 <!-- live:now -->
-**This week:** 147 commits across 4 projects, most of them in **DigitalDon**. **Today:** 0 so far. **Streak:** 20 days in a row.
+**This week:** 150 commits across 4 projects, most of them in **DigitalDon**. **Today:** 0 so far. **Streak:** 21 days in a row.
 <!-- /live:now -->
 
 <!-- live:stats -->
 <div align="center">
 
-| **2,149** | **521** | **28/30** | **20** | **23** | **4** |
+| **2,152** | **500** | **28/30** | **21** | **23** | **4** |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | commits, last 12 months | commits, last 30 days | days active | day streak | longest streak | projects this month |
 
@@ -70,16 +70,16 @@ I build products for people who trade on chain, from the bottom of the stack to 
 <!-- live:projects -->
 | Project | This week | Last 30 days | Every day, last 30 | Last commit |
 |:--|--:|--:|:--|:--|
-| **DigitalDon** | 66 | 407 | `▆▄▇█▇▅▃▃ ▆▅▃▁▃▄▄▁▂▃▂▄█▂▂▄▄▃▃▄ ` | yesterday |
-| **DiDo Mobile** | 64 | 82 | `                      ▃▃█▃▄▃▂ ` | yesterday |
-| **Zuum** | 11 | 26 | `                   ▂ █▅▃▆▃ ▄  ` | 2 days ago |
-| **DigitalDon docs** | 6 | 6 | `                            █ ` | yesterday |
+| **DigitalDon** | 66 | 383 | `▄▇█▇▅▃▃ ▆▅▃▁▃▄▄▁▂▃▂▄█▂▂▄▄▃▃▄  ` | 2 days ago |
+| **DiDo Mobile** | 64 | 82 | `                     ▃▃█▃▄▃▂  ` | 2 days ago |
+| **Zuum** | 14 | 29 | `                  ▂ █▅▃▆▃ ▄ ▄ ` | yesterday |
+| **DigitalDon docs** | 6 | 6 | `                           █  ` | 2 days ago |
 <!-- /live:projects -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=3077ca9c" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=4a1696f1" />
-  <img src="assets/activity-dark.svg?v=3077ca9c" width="100%" alt="Every commit across every project, last 12 months." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=ab613632" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=71970c29" />
+  <img src="assets/activity-dark.svg?v=ab613632" width="100%" alt="Every commit across every project, last 12 months." />
 </picture>
 
 <sub>Every commit across all my repositories, updated every day.</sub>
@@ -91,7 +91,7 @@ I build products for people who trade on chain, from the bottom of the stack to 
 **[DigitalDon](https://digitaldon.net)** is my main project: on-chain intel that tells you what a token really is before you put money in it.
 
 <!-- live:releases -->
-**698 releases** since May 2026, **196** of them in the last 30 days.
+**698 releases** since May 2026, **181** of them in the last 30 days.
 <!-- /live:releases -->
 
 <a href="https://dido.surf">
