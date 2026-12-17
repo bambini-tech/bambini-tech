@@ -2,9 +2,9 @@
 
 <a href="https://dido.surf">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=117460ce" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=4ab7118b" />
-  <img src="assets/header-dark.svg?v=117460ce" width="100%" alt="bambini-tech: I build on-chain products for people who trade." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=04459daf" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=9a45d840" />
+  <img src="assets/header-dark.svg?v=04459daf" width="100%" alt="bambini-tech: I build on-chain products for people who trade." />
 </picture>
 </a>
 
@@ -23,13 +23,13 @@
 I build products for people who trade on chain, from the bottom of the stack to the top: data pipelines, analysis engines, holder maps that show who really owns a token, bots and APIs, mobile apps and the interfaces people use every day. I ship in small steps, every day, across several projects at once. This page keeps count on its own.
 
 <!-- live:now -->
-**This week:** 0 commits across 0 projects. **Today:** 0 so far. **Streak:** 0 days in a row.
+**This week:** 23 commits across 2 projects, most of them in **DigitalDon**. **Today:** 0 so far. **Streak:** 1 days in a row.
 <!-- /live:now -->
 
 <!-- live:stats -->
 <div align="center">
 
-| **2,192** | **461** | **26/30** | **0** | **23** | **4** |
+| **2,215** | **455** | **27/30** | **1** | **23** | **4** |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | commits, last 12 months | commits, last 30 days | days active | day streak | longest streak | projects this month |
 
@@ -70,16 +70,16 @@ I build products for people who trade on chain, from the bottom of the stack to 
 <!-- live:projects -->
 | Project | This week | Last 30 days | Every day, last 30 | Last commit |
 |:--|--:|--:|:--|:--|
-| **DigitalDon** | 0 | 326 | `▇▅▃▃ ▆▅▃▁▃▄▄▁▂▃▂▄█▂▂▄▄▃▃▄ ▅   ` | 3 days ago |
-| **DiDo Mobile** | 0 | 99 | `                  ▃▃█▃▄▃▂ ▅   ` | 3 days ago |
-| **Zuum** | 0 | 30 | `               ▂ █▅▃▆▃ ▄ ▄▂   ` | 3 days ago |
-| **DigitalDon docs** | 0 | 6 | `                        █     ` | 5 days ago |
+| **DigitalDon** | 14 | 311 | `▅▃▃ ▆▅▃▁▃▄▄▁▂▃▂▄█▂▂▄▄▃▃▄ ▅▁ ▄ ` | yesterday |
+| **DiDo Mobile** | 9 | 108 | `                 ▃▃█▃▄▃▂ ▅▁ ▃ ` | yesterday |
+| **Zuum** | 0 | 30 | `              ▂ █▅▃▆▃ ▄ ▄▂    ` | 4 days ago |
+| **DigitalDon docs** | 0 | 6 | `                       █      ` | 6 days ago |
 <!-- /live:projects -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=a321abc4" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=68f3458f" />
-  <img src="assets/activity-dark.svg?v=a321abc4" width="100%" alt="Every commit across every project, last 12 months." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=79270b56" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=ed0a89ad" />
+  <img src="assets/activity-dark.svg?v=79270b56" width="100%" alt="Every commit across every project, last 12 months." />
 </picture>
 
 <sub>Every commit across all my repositories, updated every day.</sub>
@@ -91,19 +91,19 @@ I build products for people who trade on chain, from the bottom of the stack to 
 **[DigitalDon](https://digitaldon.net)** is my main project: on-chain intel that tells you what a token really is before you put money in it.
 
 <!-- live:releases -->
-**708 releases** since May 2026, **156** of them in the last 30 days.
+**713 releases** since May 2026, **150** of them in the last 30 days.
 <!-- /live:releases -->
 
 <a href="https://dido.surf">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dido-dark.svg?v=d0ad2657" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/dido-light.svg?v=c50255ad" />
-  <img src="assets/dido-dark.svg?v=d0ad2657" width="100%" alt="DiDo, the trading terminal: discover, analyze, trade. Live at dido.surf." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dido-dark.svg?v=464d8b41" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/dido-light.svg?v=f754e04b" />
+  <img src="assets/dido-dark.svg?v=464d8b41" width="100%" alt="DiDo, the trading terminal: discover, analyze, trade. Live at dido.surf." />
 </picture>
 </a>
 
 <!-- live:dido -->
-`v0.109.1` · **178 releases in 12 weeks** · last shipped **Dec 13, 2026**
+`v0.110.1` · **181 releases in 12 weeks** · last shipped **Dec 16, 2026**
 <!-- /live:dido -->
 
 **[DiDo](https://dido.surf)** is the trading terminal I'm building on top of it. Most trading screens put the chart first and hide the holders a few clicks away. DiDo turns that around: the holder map is the ground of the whole page, so you see who holds a token, which wallets move together and where the supply sits *while* you trade it. The chart, the security strip, your wallet and your trades sit on top. Discover, analyze and trade from one surface. The beta is open to `$DON` holders.
@@ -131,12 +131,12 @@ I build products for people who trade on chain, from the bottom of the stack to 
 **Recently shipped in DigitalDon**
 
 <!-- live:log -->
+- **DiDo** `v0.110.1` · dec 16: In Lite, a token's holder map now appears already in place, without the bubbles popping in and settling, so o…
+- **DiDo** `v0.110.0` · dec 16: New: a performance switch on the right of DiDo's home bar: a small gauge with Full and Lite. Lite keeps every…
+- **DiDo** `v0.109.2` · dec 14: Pinch-zooming the home field is smooth: the field stays under your fingers and no longer jumps when you lift…
 - **DiDo** `v0.109.1` · dec 13: Solana buys and sales have a second route when the main router cannot be reached.
 - **DiDo** `v0.109.0` · dec 13: Solana buys and sales keep working when one routing service is busy; DiDo checks every such trade itself befo…
 - **DiDo** `v0.108.0` · dec 13: Selling can now pay out across Solana and EVM networks: sell an EVM token for USDC in your Solana wallet, or…
-- **DiDo** `v0.107.1` · dec 13: Cross-chain buys paid with a Solana token now go through on long swap routes that were refused before, and a…
-- **DiDo backend** `v0.48.3` · dec 13: Solana buys paid in SOL keep their second route when the main router is busy.
-- **DiDo backend** `v0.48.2` · dec 13: Solana quotes no longer fail when the network node answering is a moment behind.
 <!-- /live:log -->
 
 <details>
@@ -146,10 +146,10 @@ I build products for people who trade on chain, from the bottom of the stack to 
 <!-- live:products -->
 | Product | Version | Releases | Last shipped |
 |:--|:--|--:|:--|
-| [DiDo](https://dido.surf) | [`v0.109.1`](https://github.com/bambini-tech/digitaldon-public/blob/main/changelog/dido.md) | 178 | Dec 13, 2026 |
+| [DiDo](https://dido.surf) | [`v0.110.1`](https://github.com/bambini-tech/digitaldon-public/blob/main/changelog/dido.md) | 181 | Dec 16, 2026 |
 | [Telegram bot](https://t.me/DigitalDonAnalyzeBot) | [`v2.169.1`](https://github.com/bambini-tech/digitaldon-public/blob/main/changelog/bot.md) | 265 | Dec 10, 2026 |
-| [Web Analyzer](https://analyzer.digitaldon.net) | [`v2.13.1`](https://github.com/bambini-tech/digitaldon-public/blob/main/changelog/webapp.md) | 96 | Dec 9, 2026 |
-| [Widget](https://widget.digitaldon.net/demo) | [`v1.11.5`](https://github.com/bambini-tech/digitaldon-public/blob/main/changelog/widget.md) | 38 | Dec 10, 2026 |
+| [Web Analyzer](https://analyzer.digitaldon.net) | [`v2.13.2`](https://github.com/bambini-tech/digitaldon-public/blob/main/changelog/webapp.md) | 97 | Dec 16, 2026 |
+| [Widget](https://widget.digitaldon.net/demo) | [`v1.11.6`](https://github.com/bambini-tech/digitaldon-public/blob/main/changelog/widget.md) | 39 | Dec 16, 2026 |
 | [Website](https://digitaldon.net) | [`v2.3.9`](https://github.com/bambini-tech/digitaldon-public/blob/main/changelog/website.md) | 58 | Dec 10, 2026 |
 | [DiDo backend](https://dido.surf) | [`v0.48.3`](https://github.com/bambini-tech/digitaldon-public/blob/main/changelog/dido-backend.md) | 73 | Dec 13, 2026 |
 <!-- /live:products -->
