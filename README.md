@@ -2,9 +2,9 @@
 
 <a href="https://dido.surf">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=a002a224" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=b8d1871f" />
-  <img src="assets/header-dark.svg?v=a002a224" width="100%" alt="bambini-tech: I build on-chain products for people who trade." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=865f6ac3" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=04e89577" />
+  <img src="assets/header-dark.svg?v=865f6ac3" width="100%" alt="bambini-tech: I build on-chain products for people who trade." />
 </picture>
 </a>
 
@@ -23,13 +23,13 @@
 I build products for people who trade on chain, from the bottom of the stack to the top: data pipelines, analysis engines, holder maps that show who really owns a token, bots and APIs, mobile apps and the interfaces people use every day. I ship in small steps, every day, across several projects at once. This page keeps count on its own.
 
 <!-- live:now -->
-**This week:** 14 commits across 1 project, all of them in **DigitalDon**. **Today:** 0 so far. **Streak:** 1 days in a row.
+**This week:** 14 commits across 1 project, all of them in **DigitalDon**. **Today:** 0 so far. **Streak:** 0 days in a row.
 <!-- /live:now -->
 
 <!-- live:stats -->
 <div align="center">
 
-| **2,272** | **419** | **26/30** | **1** | **23** | **4** |
+| **2,272** | **418** | **25/30** | **0** | **23** | **4** |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | commits, last 12 months | commits, last 30 days | days active | day streak | longest streak | projects this month |
 
@@ -70,16 +70,16 @@ I build products for people who trade on chain, from the bottom of the stack to 
 <!-- live:projects -->
 | Project | This week | Last 30 days | Every day, last 30 | Last commit |
 |:--|--:|--:|:--|:--|
-| **DigitalDon** | 14 | 275 | `▁▃▄▄▁▂▃▂▄█▂▂▄▄▃▃▄ ▅▁ ▄▃▅▃▂  ▄ ` | yesterday |
-| **DiDo Mobile** | 0 | 108 | `          ▃▃█▃▄▃▂ ▅▁ ▃        ` | 8 days ago |
-| **Zuum** | 0 | 30 | `       ▂ █▅▃▆▃ ▄ ▄▂           ` | 11 days ago |
-| **DigitalDon docs** | 0 | 6 | `                █             ` | 13 days ago |
+| **DigitalDon** | 14 | 274 | `▃▄▄▁▂▃▂▄█▂▂▄▄▃▃▄ ▅▁ ▄▃▅▃▂  ▄  ` | 2 days ago |
+| **DiDo Mobile** | 0 | 108 | `         ▃▃█▃▄▃▂ ▅▁ ▃         ` | 9 days ago |
+| **Zuum** | 0 | 30 | `      ▂ █▅▃▆▃ ▄ ▄▂            ` | 12 days ago |
+| **DigitalDon docs** | 0 | 6 | `               █              ` | 14 days ago |
 <!-- /live:projects -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=596bbeb1" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=8af432dc" />
-  <img src="assets/activity-dark.svg?v=596bbeb1" width="100%" alt="Every commit across every project, last 12 months." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=9180a564" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=8a18701a" />
+  <img src="assets/activity-dark.svg?v=9180a564" width="100%" alt="Every commit across every project, last 12 months." />
 </picture>
 
 <sub>Every commit across all my repositories, updated every day.</sub>
@@ -96,14 +96,14 @@ I build products for people who trade on chain, from the bottom of the stack to 
 
 <a href="https://dido.surf">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dido-dark.svg?v=f7bf70ff" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/dido-light.svg?v=723aa23e" />
-  <img src="assets/dido-dark.svg?v=f7bf70ff" width="100%" alt="DiDo, the trading terminal: discover, analyze, trade. Live at dido.surf." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dido-dark.svg?v=33787ecf" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/dido-light.svg?v=c91a0bf3" />
+  <img src="assets/dido-dark.svg?v=33787ecf" width="100%" alt="DiDo, the trading terminal: discover, analyze, trade. Live at dido.surf." />
 </picture>
 </a>
 
 <!-- live:dido -->
-`v0.119.2` · **194 releases in 13 weeks** · last shipped **Dec 23, 2026**
+`v0.119.2` · **194 releases in 14 weeks** · last shipped **Dec 23, 2026**
 <!-- /live:dido -->
 
 **[DiDo](https://dido.surf)** is the trading terminal I'm building on top of it. Most trading screens put the chart first and hide the holders a few clicks away. DiDo turns that around: the holder map is the ground of the whole page, so you see who holds a token, which wallets move together and where the supply sits *while* you trade it. The chart, the security strip, your wallet and your trades sit on top. Discover, analyze and trade from one surface. The beta is open to `$DON` holders.
