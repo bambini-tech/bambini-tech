@@ -2,9 +2,9 @@
 
 <a href="https://dido.surf">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=6869220d" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=88ede97c" />
-  <img src="assets/header-dark.svg?v=6869220d" width="100%" alt="bambini-tech: I build on-chain products for people who trade." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=2de1f732" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=a6d3f0ab" />
+  <img src="assets/header-dark.svg?v=2de1f732" width="100%" alt="bambini-tech: I build on-chain products for people who trade." />
 </picture>
 </a>
 
@@ -29,7 +29,7 @@ I build products for people who trade on chain, from the bottom of the stack to 
 <!-- live:stats -->
 <div align="center">
 
-| **2,334** | **426** | **23/30** | **0** | **23** | **4** |
+| **2,334** | **422** | **22/30** | **0** | **23** | **4** |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | commits, last 12 months | commits, last 30 days | days active | day streak | longest streak | projects this month |
 
@@ -70,16 +70,16 @@ I build products for people who trade on chain, from the bottom of the stack to 
 <!-- live:projects -->
 | Project | This week | Last 30 days | Every day, last 30 | Last commit |
 |:--|--:|--:|:--|:--|
-| **DigitalDon** | 9 | 282 | `▂▄█▂▂▄▄▃▃▄ ▅▁ ▄▃▅▃▂  ▄ ▄█▂ ▃  ` | 2 days ago |
-| **DiDo Mobile** | 0 | 108 | `   ▃▃█▃▄▃▂ ▅▁ ▃               ` | 15 days ago |
-| **Zuum** | 0 | 30 | `▂ █▅▃▆▃ ▄ ▄▂                  ` | 18 days ago |
-| **DigitalDon docs** | 0 | 6 | `         █                    ` | 20 days ago |
+| **DigitalDon** | 9 | 279 | `▄█▂▂▄▄▃▃▄ ▅▁ ▄▃▅▃▂  ▄ ▄█▂ ▃   ` | 3 days ago |
+| **DiDo Mobile** | 0 | 108 | `  ▃▃█▃▄▃▂ ▅▁ ▃                ` | 16 days ago |
+| **Zuum** | 0 | 29 | ` █▅▃▆▃ ▄ ▄▂                   ` | 19 days ago |
+| **DigitalDon docs** | 0 | 6 | `        █                     ` | 21 days ago |
 <!-- /live:projects -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=3be5c80f" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=a30fd39c" />
-  <img src="assets/activity-dark.svg?v=3be5c80f" width="100%" alt="Every commit across every project, last 12 months." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=49531e95" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=67503e4d" />
+  <img src="assets/activity-dark.svg?v=49531e95" width="100%" alt="Every commit across every project, last 12 months." />
 </picture>
 
 <sub>Every commit across all my repositories, updated every day.</sub>
@@ -96,14 +96,14 @@ I build products for people who trade on chain, from the bottom of the stack to 
 
 <a href="https://dido.surf">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dido-dark.svg?v=dfb8008b" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/dido-light.svg?v=7ea25963" />
-  <img src="assets/dido-dark.svg?v=dfb8008b" width="100%" alt="DiDo, the trading terminal: discover, analyze, trade. Live at dido.surf." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dido-dark.svg?v=77b5c46e" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/dido-light.svg?v=c868d711" />
+  <img src="assets/dido-dark.svg?v=77b5c46e" width="100%" alt="DiDo, the trading terminal: discover, analyze, trade. Live at dido.surf." />
 </picture>
 </a>
 
 <!-- live:dido -->
-`v0.125.0` · **201 releases in 14 weeks** · last shipped **Dec 29, 2026**
+`v0.125.0` · **201 releases in 15 weeks** · last shipped **Dec 29, 2026**
 <!-- /live:dido -->
 
 **[DiDo](https://dido.surf)** is the trading terminal I'm building on top of it. Most trading screens put the chart first and hide the holders a few clicks away. DiDo turns that around: the holder map is the ground of the whole page, so you see who holds a token, which wallets move together and where the supply sits *while* you trade it. The chart, the security strip, your wallet and your trades sit on top. Discover, analyze and trade from one surface. The beta is open to `$DON` holders.
